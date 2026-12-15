@@ -31,7 +31,7 @@
     <parent>
         <groupId>org.jboss</groupId>
         <artifactId>jboss-parent</artifactId>
-        <version>51</version>
+        <version>55</version>
     </parent>
 
     <licenses>
@@ -44,7 +44,12 @@
 
     <properties>
         <jdk.min.version>17</jdk.min.version>
+        <maven.min.version>3.6.3</maven.min.version>
+        <maven.compiler.release>17</maven.compiler.release>
         <version.org.jacoco>0.8.14</version.org.jacoco>
+        <version.org.jboss.modules>2.2.0.Final</version.org.jboss.modules>
+        <version.org.testng>7.12.0</version.org.testng>
+        <version.surefire>3.5.6</version.surefire>
     </properties>
 
     <modules>
@@ -123,13 +128,13 @@
             <dependency>
                 <groupId>org.jboss.modules</groupId>
                 <artifactId>jboss-modules</artifactId>
-                <version>2.2.0.Final</version>
+                <version>${version.org.jboss.modules}</version>
                 <scope>provided</scope>
             </dependency>
             <dependency>
                 <groupId>org.testng</groupId>
                 <artifactId>testng</artifactId>
-                <version>7.11.0</version>
+                <version>${version.org.testng}</version>
                 <scope>test</scope>
             </dependency>
         </dependencies>

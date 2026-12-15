@@ -35,12 +35,11 @@ jobs:
       with:
         distribution: ${{ matrix.jdk-distribution }}
         java-version: |
-          11
           17
           21
           25
     - name: Run Tests
-      run: mvn -ntp -U -B -fae clean install -Pjava25-test-classpath "-Djava11.home=${{env.JAVA_HOME_11_X64}}${{env.JAVA_HOME_11_ARM64}}" "-Djava17.home=${{env.JAVA_HOME_17_X64}}${{env.JAVA_HOME_17_ARM64}}" "-Djava21.home=${{env.JAVA_HOME_21_X64}}${{env.JAVA_HOME_21_ARM64}}"
+      run: mvn -ntp -U -B -fae clean install -Pjava25-test-classpath "-Djava17.home=${{env.JAVA_HOME_17_X64}}${{env.JAVA_HOME_17_ARM64}}" "-Djava21.home=${{env.JAVA_HOME_21_X64}}${{env.JAVA_HOME_21_ARM64}}"
     - uses: actions/upload-artifact@v6
       if: failure()
       with:

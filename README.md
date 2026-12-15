@@ -7,8 +7,8 @@ addressing many problems of JDK serialization API while remaining fully compatib
 
 Prerequisites:
 
-* JDK 11 or newer - check `java -version`
-* Maven 3.6.0 or newer - check `mvn -v`
+* JDK 17 or newer - check `java -version`
+* Maven 3.6.3 or newer - check `mvn -v`
 
 To build with your own Maven installation:
 

@@ -60,52 +60,7 @@
     <build>
         <plugins>
             <plugin>
-                <artifactId>maven-compiler-plugin</artifactId>
-                <configuration>
-                    <testRelease>11</testRelease>
-                </configuration>
-                <executions>
-                    <execution>
-                        <id>default-testCompile</id>
-                        <configuration>
-                            <testExcludes>
-                                <exclude>**/org/jboss/test/marshalling/RecordTests.java</exclude>
-                                <exclude>**/org/jboss/test/marshalling/RecordTestFactory.java</exclude>
-                            </testExcludes>
-                        </configuration>
-                    </execution>
-                    <execution>
-                        <id>build-java16-specific-tests</id>
-                        <phase>test-compile</phase>
-                        <goals>
-                            <goal>testCompile</goal>
-                        </goals>
-                        <configuration>
-                            <testRelease>16</testRelease>
-                            <testIncludes>
-                                <include>**/org/jboss/test/marshalling/RecordTests.java</include>
-                                <include>**/org/jboss/test/marshalling/RecordTestFactory.java</include>
-                            </testIncludes>
-                        </configuration>
-                    </execution>
-                </executions>
-            </plugin>
-            <plugin>
                 <artifactId>maven-surefire-plugin</artifactId>
-                <executions>
-                    <execution>
-                        <id>java11-test</id>
-                        <configuration>
-                            <excludes>
-                                <exclude>**/*$*</exclude>
-                                <exclude>**/RecordTestFactory.*</exclude>
-                            </excludes>
-                            <includes>
-                                <include>**/*TestFactory.java</include>
-                            </includes>
-                        </configuration>
-                    </execution>
-                </executions>
                 <configuration>
                     <includes>
                         <include>**/*TestFactory.java</include>
